@@ -25,5 +25,9 @@
 	"packageManager": "yarn@4.6.0",
 	"dependencies": {
 		"lucide-svelte": "^0.474.0"
+	},
+	"resolutions": {
+		"@sveltejs/kit/cookie": "^0.7.2",
+		"node-gyp/tar": "^8.0.0"
 	}
 }
